@@ -69,5 +69,5 @@ Make sure to set the `admin.storefrontUrl` configuration in `medusa-config.ts` o
 
 ## More Resources
 
-- [Medusa Documentatin](https://docs.medusajs.com)
+- [Medusa Documentation](https://docs.medusajs.com)
 - [OpenAPI Spec file](https://res.cloudinary.com/dza7lstvk/raw/upload/v1756719230/OpenApi/Product_Feed_qdma7g.yaml): Can be imported into tools like Postman to view and send requests to this project's API routes.
